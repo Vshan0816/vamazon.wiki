@@ -1,3 +1,3 @@
 Welcome to the vamazon wiki!
 
-#Vamazon design documents
+# Vamazon design documents
