@@ -14,7 +14,7 @@
 + index on email, unique: true
 + index on session token, unique: true
 + has many: reviews
-+ has one: cart
++ has many: cart items
 
 
 ## Product
@@ -40,7 +40,7 @@
 | user_id     | integer   | not null, indexed, foreign key |
 | product_id  | integer   | not null, indexed, foreign key |
 | title       | string    | not null                       |
-| body        | text      |                                |
+| body        | text      | not null                       |
 | rating      | integer   | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
@@ -51,28 +51,18 @@
 + belongs to product
 
 
-## cart
-| column name | data type |             details            |
-|:-----------:|:---------:|:------------------------------:|
-| id          | integer   | not null, primary key          |
-| user_id     | integer   | not null, indexed, foreign key |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
- 
-+ index on user id
-+ belongs to user
-+ has many cart items
 
 ## cart_items
 | column name | data type |             details            |
 |:-----------:|:---------:|:------------------------------:|
 | id          | integer   | not null, primary key          |
 | product_id  | integer   | not null, indexed, foreign key |
-| cart_id     | integer   | not null, indexed, foreign key |
+| user_id     | integer   | not null, indexed, foreign key |
 | quantity    | integer   | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
 + index on product id
-+ index on cart id
-+ belongs to cart
++ index on user id
++ belongs to user
++ belongs to product
