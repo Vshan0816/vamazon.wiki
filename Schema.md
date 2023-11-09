@@ -17,7 +17,7 @@
 + has many: cart items
 
 
-## Product
+## `products`
 | column name | data type |        details        |
 |:-----------:|:---------:|:---------------------:|
 | id          | integer   | not null, primary key |
@@ -33,7 +33,7 @@
 + index on category
 + product has many reviews
 
-## Reviews/Rating
+## `reviews/ratings`
 | column name | data type |             details            |
 |:-----------:|:---------:|:------------------------------:|
 | id          | integer   | not null, primary key          |
@@ -52,7 +52,7 @@
 
 
 
-## cart_items
+## `cart_items`
 | column name | data type |             details            |
 |:-----------:|:---------:|:------------------------------:|
 | id          | integer   | not null, primary key          |
@@ -67,7 +67,7 @@
 + belongs to user
 + belongs to product
 
-## Orders
+## `orders`
 | column name | data type |             details            |
 |:-----------:|:---------:|:------------------------------:|
 | id          | integer   | not null, primary key          |
