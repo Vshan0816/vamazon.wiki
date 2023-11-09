@@ -21,7 +21,7 @@ Vamazon, an amazon clone, is an diverse e-commerce platform that offers a wide r
 + logged in users can delete the cart item in their cart (Delete)
 
 ### 5. Reviews/Ratings (2 days)
-+ logged in user will be able to create reviews (Create)
++ logged in user will be able to create reviews, after they have ordered an Item (Create)
 + any user will be able to read reviews of products (Read)
 + logged in user will be able to edit their review (Update)
 + logged in user will be able to delete their review (Delete)
