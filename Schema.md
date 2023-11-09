@@ -15,6 +15,7 @@
 + index on session token, unique: true
 + has many: reviews
 + has many: cart items
++ has many: orders
 
 
 ## `products`
@@ -75,3 +76,8 @@
 | cart_item_id| integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+
++ index on user id
++ index on cart item id
++ belongs to user
++ belongs to cart item
