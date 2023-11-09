@@ -1,5 +1,7 @@
 Welcome to the vamazon wiki!
 
+[Live Page Placeholder](https://github.com/Vshan0816/vamazon/wiki)
+
 # Vamazon design documents
 
 + [Feature List](https://github.com/Vshan0816/vamazon/wiki/Feature-List)
