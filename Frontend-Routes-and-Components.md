@@ -8,7 +8,7 @@
   + `SessionForm`
 + `/users/cart`
   + `CartIndex`
-    +`CartIndexItem`
+    + `CartIndexItem`
 + `/products/:productId`
   + `ProductIndexItem`, 
     + `ProductReviewIndex`
