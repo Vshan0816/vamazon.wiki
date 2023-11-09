@@ -11,8 +11,8 @@
     +`CartIndexItem`
 + `/products/:productId`
   + `ProductIndexItem`, 
-    +`ProductReviewIndex`
-       +`ProductReviewIndexItem`
+    + `ProductReviewIndex`
+       + `ProductReviewIndexItem`
 + `/users/orders`
    + `OrdersIndex`
      + `CartIndexItems`
