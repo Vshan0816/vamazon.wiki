@@ -15,7 +15,7 @@
        + `ProductReviewIndexItem`
 + `/users/orders`
    + `OrdersIndex`
-     + `CartIndexItems`
+     + `CartIndexItem`
        + `ReviewForm`
 
 
