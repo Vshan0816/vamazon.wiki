@@ -27,4 +27,8 @@
 + `PATCH /api/users/:user_id/cart_items/:id` - edit a quantity of a product of a cart
 + `DELETE /api/users/:user_id/cart_items/:id` - remove a cart item from the user's cart
 
+### `orders`
++ `GET /api/users/:user_id/orders` - gets the orders of a user
++ `POST /api/users/:user_id/orders` - add a order to the user
+
 
