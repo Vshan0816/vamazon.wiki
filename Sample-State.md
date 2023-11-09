@@ -4,18 +4,17 @@
     users:{
             1:{
                 id: 1,
-                username: "Vincent Shan",
+                name: "Vincent Shan",
                 email: "vincent@gmail.com"
               },
             2:{
-                id: 2                id: 2
-
-                username: "Amin Babar",
+                id: 2 ,
+                name: "Amin Babar",
                 email: "amin@gmail.com"
               },
             3:{
                 id: 3,
-                username: "Clarence Smith",
+                name: "Clarence Smith",
                 email: "clarence@gmail.com"
               }
           },
